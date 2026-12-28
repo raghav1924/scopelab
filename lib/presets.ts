@@ -1,0 +1,40 @@
+import type { ScopeConfig } from "./scopeEngine";
+
+export const BUILTIN_SCOPES: ScopeConfig[] = [
+  {
+    id: "card-donut-slot",
+    name: "Card Donut Scope (.card to .slot)",
+    mode: "donut",
+    rootSelector: ".card",
+    limitSelector: ".card-slot",
+    targetSelector: "h3, p",
+    enableDonutLimit: true,
+    useCascadeLayer: true,
+    layerOrder: ["reset", "base", "components", "utilities"],
+    activeLayer: "components",
+  },
+  {
+    id: "modal-layer-priority",
+    name: "Cascade Layer Override",
+    mode: "layer",
+    rootSelector: ".dialog",
+    limitSelector: ".dialog-body",
+    targetSelector: ".label",
+    enableDonutLimit: true,
+    useCascadeLayer: true,
+    layerOrder: ["reset", "tokens", "components", "overrides"],
+    activeLayer: "overrides",
+  },
+  {
+    id: "sidebar-nav-isolation",
+    name: "Sidebar Subtree Isolation",
+    mode: "audit",
+    rootSelector: ".sidebar",
+    limitSelector: ".embed-island",
+    targetSelector: "a",
+    enableDonutLimit: true,
+    useCascadeLayer: true,
+    layerOrder: ["reset", "base", "components", "utilities"],
+    activeLayer: "utilities",
+  },
+];
