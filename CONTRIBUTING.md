@@ -13,3 +13,7 @@ Thank you for contributing to **ScopeLab**!
    npm run build
    backend/.venv/bin/python -m unittest backend/test_api.py
    ```
+
+## Cascade Checklist
+
+- Verify `@scope (.root) to (.limit)` and `@layer` priority order emit cleanly.
